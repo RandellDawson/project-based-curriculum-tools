@@ -53,7 +53,7 @@ Along with the above changes, the `challengeOrder` key in the project's `meta.js
 
 ### Solution Steps
 1. Edit the `reoder-steps.js` file by changing the `projectPath` and `projectMetaPath` variables' values to reflect your local setup.
-2. Open a second terminal session and use `git` to create a new branch of your locally "synced" freecodecamp `master` branch.
+2. Open a second terminal session and use `git` to create a new branch of your locally "synced" freecodecamp `main` branch.
 3. Run this script (reorder.js) in the first terminal session:
   ```bash
   node reorder-steps.js
