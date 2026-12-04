@@ -1,5 +1,14 @@
 # Free Code Camp Project-based Curriculum Tools
 
+## Archived — No Longer Maintained
+
+This repository is no longer actively maintained and is preserved for historical reference.
+
+The code may no longer be compatible with current APIs or dependencies.
+
+---
+
+
 This repo is for tools to help facilitate the creation and maintenance of the Free Code Camp project-based curriculum.
 
 ## [reorder-steps.js](reorder-steps.js)
